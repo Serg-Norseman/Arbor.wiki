@@ -2,7 +2,7 @@
 
 ## C++
 
-C++ port of 'ArborGVT' provides its functionality through the 'arborgvt.dll' by providing `IArborVisual` with COM interface.
+C++ port of 'ArborGVT' provides its functionality through the 'arborgvt.dll' via `IArborVisual` COM interface.
 
 Provided by the DLL `IArborVisual` is not a "pure" COM object. It's just an object that implements `IUnknown` and thus having ref-counting. But in general this is an "usual" C++ object.
 
