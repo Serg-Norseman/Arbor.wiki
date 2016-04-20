@@ -24,7 +24,7 @@ C++ port of 'ArborGVT' uses SSE instructions set (up to SSE4.1).
 
 To exploit 'ArborGVT' in a client code one must use `IArborVisual` COM interface, provided by 'arborgvt.dll'.
 
-"[How to use 'ArborGVT'](https://github.com/Serg-Norseman/Arbor/wiki/How-to-use-%60ArborGVT%E2%80%99)" provides more detailed information about the library usage.
+"[How to use 'ArborGVT'](https://github.com/Serg-Norseman/Arbor/wiki/How-to-use-'ArborGVT')" provides more detailed information about the library usage.
 
 ### How to build the library from source code
 
