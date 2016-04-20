@@ -1,12 +1,12 @@
-# How to use `ArborGVT’
+# How to use 'ArborGVT'
 
 ## C++
 
-C++ port of 'ArborGVT’ provides its functionality through the ‘arborgvt.dll’ by providing `IArborVisual` with COM interface.
+C++ port of 'ArborGVT' provides its functionality through the 'arborgvt.dll' by providing `IArborVisual` with COM interface.
 
-Provided by the DLL `IArborVisual` is not a “pure” COM object. It’s just an object that implements `IUnknown` and thus having ref-counting. But in general this is an “usual” C++ object.
+Provided by the DLL `IArborVisual` is not a "pure" COM object. It's just an object that implements `IUnknown` and thus having ref-counting. But in general this is an "usual" C++ object.
 
-‘arborgvt.dll’ exports single function: `createArborVisual`. Client code uses this exported function to create `IArborVisual` object.
+'arborgvt.dll' exports single function: `createArborVisual`. Client code uses this exported function to create `IArborVisual` object.
 
 Assuming client is written on C++ too:
 
@@ -29,7 +29,7 @@ where:
   * `createdWindow` is handle to an event that is set to signaled state after the new window got valid HWND,
   * ` WM_NOTIFY_DPICHANGED` is a message identifier sent to the new window when parent window (`hwnd`) gets `WM_DPICHANGED` message.
 
-`IArborVisual::createWindow` method creates new window **asynchronously**. That’s why this method requires `createdWindow` event.
+`IArborVisual::createWindow` method creates new window **asynchronously**. That's why this method requires `createdWindow` event.
 Once the new window is ready (`createdWindow` was set to signaled state) you can retrieve its HWND with `IArborVisual::getHWND` method.
 
 When you want to add new data to the graph you have two options: add two vertices and connecting edge with one call and add vertices and edges with dedicated methods.
