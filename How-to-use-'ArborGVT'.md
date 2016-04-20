@@ -18,7 +18,7 @@ HRESULT hr = createArborVisual(&visual);
 Then you call `IArborVisual::createWindow` method:
 
 ```cpp
-hr = m_visual->createWindow(hwnd, style, exStyle, createdWindow, WM_NOTIFY_DPICHANGED);
+hr = visual->createWindow(hwnd, style, exStyle, createdWindow, WM_NOTIFY_DPICHANGED);
 ```
 
 where:
