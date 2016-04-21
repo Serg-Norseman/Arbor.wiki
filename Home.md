@@ -30,5 +30,5 @@ To exploit 'ArborGVT' in a client code one must use `IArborVisual` COM interface
 
 Just use GNU make with Makefile located at '/cpp/solution/Makefile/gnumake/Makefile' (relative to project root folder).
 
-"Build 'ArborGVT'" provides detailed information about making binary releases.
+"[Build 'ArborGVT'](https://github.com/Serg-Norseman/Arbor/wiki/Build-'ArborGVT')" provides detailed information about making binary releases.
 
